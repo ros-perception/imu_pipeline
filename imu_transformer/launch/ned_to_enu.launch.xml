@@ -5,7 +5,7 @@
 
   <!-- Static tfs -->
   <node pkg="tf2_ros" exec="static_transform_publisher" name="tf_imu_ned_enu"
-        args="0 0 0 1.5708 0 3.1416 imu_link_ned imu_link" output="screen"/>
+        args="--yaw 1.5708 --roll 3.1416 --frame-id imu_link_ned --child-frame-id imu_link" output="screen"/>
 
   <!-- Transforms NED IMU data pulished in frame imu_link_ned on topics /imu_ned and /mag_ned to
    ENU data in frame imu_link published on /imu_enu and /mag_enu -->
