@@ -15,7 +15,7 @@
 #include <Eigen/Eigen>
 #include <Eigen/Geometry>
 
-#include <imu_transformer/tf2_sensor_msgs.h>
+#include <tf2_sensor_msgs/tf2_sensor_msgs.hpp>
 
 void compareCovariances(const std::array<double, 9>& c1, const std::array<double, 9>& c2)
 {
