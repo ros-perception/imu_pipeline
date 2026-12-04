@@ -6,9 +6,9 @@
 
   <license>GPL-3.0-only</license>
 
-  <url type="website">http://ros.org/wiki/imu_transformer</url>
-  <url type="bugtracker">https://github.com/ros-perception/imu_transformer/issues</url>
-  <url type="repository">https://github.com/ros-perception/imu_transformer</url>
+  <url type="website">https://docs.ros.org/en/rolling/p/imu_transformer/</url>
+  <url type="bugtracker">https://github.com/ros-perception/imu_pipeline/issues</url>
+  <url type="repository">https://github.com/ros-perception/imu_pipeline</url>
 
   <author email="pbovbel@clearpathrobotics.com">Paul Bovbel</author>
   <maintainer email="pbovbel@clearpathrobotics.com">Paul Bovbel</maintainer>
