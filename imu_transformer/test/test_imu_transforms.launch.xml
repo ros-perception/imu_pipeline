@@ -12,8 +12,8 @@
      The orientation in the output of this command should match the orientation that is output in imu_out/data - which
      should be orientation of the imu_link_ned frame in the world frame. -->
 
-    <node pkg="tf2_ros" exec="static_transform_publisher" args="0.7 0 0 1.5708 0 0 world imu_link" />
-    <node pkg="tf2_ros" exec="static_transform_publisher" args="0.5 0.5 0 1.5708 0 3.1416 imu_link imu_link_ned" />
+    <node pkg="tf2_ros" exec="static_transform_publisher" args="--x 0.7 --yaw 1.5708 --frame-id world --child-frame-id imu_link" />
+    <node pkg="tf2_ros" exec="static_transform_publisher" args="--x 0.5 --y 0.5 --yaw 1.5708 --roll 3.1416 --frame-id imu_link --child-frame-id imu_link_ned" />
     <node name="transformer" pkg="imu_transformer" exec="imu_transformer_node">
         <param name="target_frame" value="imu_link_ned" />
     </node>

@@ -122,14 +122,3 @@ It publishes the static transform between both frames, and runs the node.
 .. code-block:: console
 
    $ ros2 launch imu_transformer ned_to_enu.launch.xml
-
-See :ref:`Known issues`: today the static transform fails to start.
-
-.. _Known issues:
-
-4. Known issues
----------------
-
-* ``ned_to_enu.launch.xml`` passes the transform to ``static_transform_publisher`` with positional arguments, which it doesn't accept any more:
-  it fails with ``error parsing command line arguments: Frame id must not be empty``, and no data is published.
-  Publish the transform yourself, as in :doc:`tutorials`.
