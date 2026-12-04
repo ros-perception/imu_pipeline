@@ -4,6 +4,10 @@
   <version>0.6.2</version>
   <description>Node/components to transform sensor_msgs::Imu data from one frame into another.</description>
 
+  <maintainer email="pbovbel@clearpathrobotics.com">Paul Bovbel</maintainer>
+  <maintainer email="tbaltovski@clearpathrobotics.com">Tony Baltovski</maintainer>
+  <maintainer email="mfergs7@gmail.com">Michael Ferguson</maintainer>
+
   <license>GPL-3.0-only</license>
 
   <url type="website">http://ros.org/wiki/imu_transformer</url>
@@ -11,9 +15,6 @@
   <url type="repository">https://github.com/ros-perception/imu_transformer</url>
 
   <author email="pbovbel@clearpathrobotics.com">Paul Bovbel</author>
-  <maintainer email="pbovbel@clearpathrobotics.com">Paul Bovbel</maintainer>
-  <maintainer email="tbaltovski@clearpathrobotics.com">Tony Baltovski</maintainer>
-  <maintainer email="mfergs7@gmail.com">Michael Ferguson</maintainer>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
