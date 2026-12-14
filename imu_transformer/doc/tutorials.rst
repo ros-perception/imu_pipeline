@@ -31,7 +31,7 @@ The rotation between them is 90 degrees of yaw and 180 degrees of roll:
        -r imu_in:=imu_ned -r imu_out:=imu_enu -r mag_in:=mag_ned -r mag_out:=mag_enu \
        -p target_frame:=imu_link
 
-``ros2 launch imu_transformer ned_to_enu.launch.xml`` does steps 1 and 2, but today its static transform fails to start (see :ref:`Known issues`).
+``ros2 launch imu_transformer ned_to_enu.launch.xml`` does steps 1 and 2 at once.
 
 3. Publish IMU data in NED
 --------------------------
