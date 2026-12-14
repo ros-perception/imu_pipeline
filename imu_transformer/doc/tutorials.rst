@@ -14,8 +14,8 @@ Open a new terminal for each step, and source ROS 2 in each one.
 1. Publish the transform between both frames
 --------------------------------------------
 
-The IMU reports its data in the frame ``imu_link_ned``: x forward, y right, z down.
-``imu_link`` is the same IMU in ENU axes: x forward, y left, z up.
+The IMU reports its data in the frame ``imu_link_ned``: x north, y east, z down.
+``imu_link`` is the same IMU in ENU axes: x east, y north, z up.
 The rotation between them is 90 degrees of yaw and 180 degrees of roll:
 
 .. code-block:: console

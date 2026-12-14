@@ -87,5 +87,5 @@ Stop the ``cmd_vel`` publisher of step 3, and make the robot drive straight:
    $ ros2 topic pub -r 10 /cmd_vel geometry_msgs/msg/TwistStamped "{twist: {linear: {x: 0.5}}}"
 
 The bias stops changing, and ``imu_biased`` has the measured angular velocity minus the bias.
-After about 10 seconds stopped, it is around 0.0001 rad/s: the heading drifts by that much, instead of 0.05 rad/s.
+After about 10 seconds stopped, it is around 0.0003 rad/s: the heading drifts by that much, instead of 0.05 rad/s.
 The longer the robot was stopped before, the closer the bias is to the real one.
